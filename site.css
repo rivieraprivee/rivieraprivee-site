@@ -126,4 +126,8 @@ footer .flinks{display:flex;flex-direction:column;gap:6px}footer .flinks b{color
 footer .flinks a{color:#d9d2c5;text-decoration:none}footer .flinks a:hover{color:#fff}footer .langs{display:grid;grid-template-columns:repeat(2,auto);gap:6px 18px}footer .langs b{grid-column:1/-1}
 .langpick{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.langpick .btn{color:#fff;border-color:#fff}
 .vtop .price{margin:4px 0 0}
+picture{display:contents}
+.lede{font-size:clamp(18px,1.6vw,20px);max-width:40em}
+.guidepic{min-height:clamp(240px,40vw,420px);margin:24px 0 8px}
+.prose h2{font-size:clamp(26px,3vw,36px);margin:1.4em 0 .4em}.prose p{max-width:44em}
 @media(max-width:860px){.dest{grid-template-columns:minmax(0,1fr)}}
