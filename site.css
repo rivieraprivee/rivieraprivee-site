@@ -127,6 +127,10 @@ footer .flinks a{color:#d9d2c5;text-decoration:none}footer .flinks a:hover{color
 .langpick{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.langpick .btn{color:#fff;border-color:#fff}
 .vtop .price{margin:4px 0 0}
 picture{display:contents}
+.welcome h2{font-size:clamp(26px,3vw,34px);margin:1.3em 0 .4em}.welcome ul{padding-left:1.1em}.welcome li{margin:0 0 8px}
+.wtoc{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:18px 0 0}.nums{width:100%;border-collapse:collapse}.nums td{padding:9px 0;border-bottom:1px solid var(--line)}.nums .n{text-align:right;white-space:nowrap;padding-left:12px}
+.winter{background:var(--ink);color:#f4efe6}.winter .eyebrow{color:#e7b98f}.winter h2{color:#fff}.winter .note{color:#cfc6b8}
+.winter .intro p{color:#ece5d9}.winter .intro p.note{color:#cfc6b8}.winter .wprice{font:500 clamp(28px,3vw,38px)/1.2 "Cormorant Garamond",Georgia,serif;color:#fff !important;margin:0 0 10px}
 .lede{font-size:clamp(18px,1.6vw,20px);max-width:40em}
 .guidepic{min-height:clamp(240px,40vw,420px);margin:24px 0 8px}
 .prose h2{font-size:clamp(26px,3vw,36px);margin:1.4em 0 .4em}.prose p{max-width:44em}
